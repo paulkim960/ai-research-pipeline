@@ -1,0 +1,35 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "llama_cpp_python": "0.3.38",
+  "input_sha256": "f7dc5a56da733f32f629a9122ea418fb389d86524b2f8fa44d01d479f9f2c45e",
+  "prompt": "Is this headline relevant to digital asset markets or AI computing infrastructure?\nInclude crypto, Bitcoin funds, stablecoins, data center power and AI chips.\nExclude unrelated sports, entertainment and local events. Answer Yes or No.",
+  "scores": {
+    "N01": 86,
+    "N02": 75,
+    "N03": 86,
+    "N04": 68,
+    "N05": 50,
+    "N06": 70,
+    "N07": 71,
+    "N08": 48,
+    "N09": 83,
+    "N10": 78,
+    "N11": 55,
+    "N12": 65
+  },
+  "yes_minus_no_logits": {
+    "N01": 3.57566,
+    "N02": 2.15466,
+    "N03": 3.57566,
+    "N04": 1.52872,
+    "N05": 0.01495,
+    "N06": 1.71077,
+    "N07": 1.83278,
+    "N08": -0.14936,
+    "N09": 3.18326,
+    "N10": 2.55056,
+    "N11": 0.38798,
+    "N12": 1.21591
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Field Notes</title>
+    <link>https://field-notes.example/</link>
+    <description>Fictional headlines with Korean summaries</description>
+    <item>
+      <guid isPermaLink="false">N08</guid>
+      <pubDate>Mon, 07 Sep 2026 06:46:00 +0900</pubDate>
+      <title>Local museum extends weekend hours through October</title>
+      <description>지역 박물관이 10월까지 주말 운영 시간을 연장한다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N05</guid>
+      <pubDate>Mon, 07 Sep 2026 06:24:00 +0900</pubDate>
+      <title>City marathon moves the finish line to the east gate</title>
+      <description>시내 마라톤 대회의 결승선이 동문으로 옮겨졌다.</description>
+    </item>
+  </channel>
+</rss>

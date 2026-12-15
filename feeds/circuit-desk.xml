@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Circuit Desk</title>
+    <link>https://circuit-desk.example/</link>
+    <description>Fictional headlines with Korean summaries</description>
+    <item>
+      <guid isPermaLink="false">N12</guid>
+      <pubDate>Mon, 07 Sep 2026 07:16:00 +0900</pubDate>
+      <title>Cloud operator orders 4,800 GPUs for AI training.</title>
+      <description>클라우드 사업자가 AI 학습용 GPU 4,800개를 주문했다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N09</guid>
+      <pubDate>Mon, 07 Sep 2026 06:53:00 +0900</pubDate>
+      <title>AI chip supplier doubles high-bandwidth memory orders</title>
+      <description>AI 반도체 공급사가 고대역폭 메모리 주문량을 두 배로 늘렸다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N04</guid>
+      <pubDate>Mon, 07 Sep 2026 06:21:00 +0900</pubDate>
+      <title>Cloud operator orders 4,800 GPUs for AI training</title>
+      <description>클라우드 사업자가 AI 학습용 GPU 4,800개를 주문했다.</description>
+    </item>
+  </channel>
+</rss>

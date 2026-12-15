@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Delta Wire</title>
+    <link>https://delta-wire.example/</link>
+    <description>Fictional headlines with Korean summaries</description>
+    <item>
+      <guid isPermaLink="false">N10</guid>
+      <pubDate>Mon, 07 Sep 2026 06:58:00 +0900</pubDate>
+      <title>Crypto exchange cuts Bitcoin trading fees to 0.08%</title>
+      <description>가상자산 거래소가 비트코인 거래 수수료율을 0.08%로 낮췄다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N06</guid>
+      <pubDate>Mon, 07 Sep 2026 06:31:00 +0900</pubDate>
+      <title>Stablecoin issuer shifts 12% of reserves into short-term bills</title>
+      <description>스테이블코인 발행사가 준비금의 12%를 단기 국채로 옮겼다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N03</guid>
+      <pubDate>Mon, 07 Sep 2026 06:12:00 +0900</pubDate>
+      <title>Spot Bitcoin funds report $84 million in weekly inflows</title>
+      <description>비트코인 현물 펀드에 한 주간 8,400만 달러가 순유입됐다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N01</guid>
+      <pubDate>Mon, 07 Sep 2026 06:05:00 +0900</pubDate>
+      <title>Spot Bitcoin funds report $84 million in weekly inflows</title>
+      <description>비트코인 현물 펀드에 한 주간 8,400만 달러가 순유입됐다.</description>
+    </item>
+  </channel>
+</rss>

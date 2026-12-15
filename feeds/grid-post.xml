@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Grid Post</title>
+    <link>https://grid-post.example/</link>
+    <description>Fictional headlines with Korean summaries</description>
+    <item>
+      <guid isPermaLink="false">N11</guid>
+      <pubDate>Mon, 07 Sep 2026 07:14:00 +0900</pubDate>
+      <title>Utility delays power delivery to AI campus by six months</title>
+      <description>전력회사가 AI 단지에 전력 공급을 시작하는 시점을 6개월 늦췄다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N07</guid>
+      <pubDate>Mon, 07 Sep 2026 06:38:00 +0900</pubDate>
+      <title>AI data center secures 240 MW grid connection.</title>
+      <description>AI 데이터센터가 전력망을 통해 240MW의 전력을 공급받을 수 있게 됐다.</description>
+    </item>
+    <item>
+      <guid isPermaLink="false">N02</guid>
+      <pubDate>Mon, 07 Sep 2026 06:09:00 +0900</pubDate>
+      <title>AI data center secures 240 MW grid connection</title>
+      <description>AI 데이터센터가 전력망을 통해 240MW의 전력을 공급받을 수 있게 됐다.</description>
+    </item>
+  </channel>
+</rss>

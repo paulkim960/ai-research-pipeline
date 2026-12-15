@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Replay recorded model scores on fictional headlines and trace each Korean briefing item to its English source.">
+  <title>AI Research Pipeline</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="#pipeline">
+      <svg viewBox="0 0 32 32" width="29" height="29" aria-hidden="true"><path d="M0 3h32l-5 7H0zm0 10h25l-5 7H0zm0 10h18l-5 7H0z"/></svg>
+      AI Research Pipeline
+    </a>
+    <nav aria-label="Views">
+      <a href="#pipeline" id="pipeline-link">Selection</a>
+      <a href="#brief" id="brief-link">Briefing</a>
+    </nav>
+    <div class="links">
+      <button id="about">Method</button>
+      <a href="https://github.com/paulkim960/ai-research-pipeline">GitHub ↗</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <p id="loading" role="status">Loading the fictional feed…</p>
+  <div id="app" hidden>
+    <section class="intro">
+      <div><h1>Morning edition</h1>
+        <p>Digital assets &amp; AI infrastructure <span>·</span> Fictional feed</p>
+      </div>
+      <div id="controls">
+        <div class="threshold">
+          <label for="score">Minimum score <output id="minimum" for="score">65</output></label>
+          <input id="score" type="range" min="0" max="100" value="65">
+        </div>
+        <fieldset><legend>Per publisher</legend>
+          <div class="caps">
+            <label><input type="radio" name="cap" value="1" checked><span>1</span></label>
+            <label><input type="radio" name="cap" value="2"><span>2</span></label>
+            <label><input type="radio" name="cap" value="3"><span>3</span></label>
+            <label><input type="radio" name="cap" value="12"><span>All</span></label>
+          </div>
+        </fieldset>
+        <button id="reset" class="reset">↺ Reset</button>
+      </div>
+    </section>
+    <div id="flow" role="group" aria-label="Stories remaining at each stage" aria-live="polite"></div>
+    <div class="workspace">
+      <section id="feed">
+        <div class="bar">
+          <h2>Headlines</h2>
+          <select id="filter" aria-label="Filter headlines by decision">
+            <option value="all">All decisions</option><option value="in">In brief</option>
+            <option value="repeat">Repeat</option><option value="low">Low score</option>
+            <option value="cap">Source cap</option>
+          </select>
+        </div>
+        <div class="row labels"><span>ID</span><span>Source · KST</span><span>Score</span><span>Decision</span></div>
+        <div id="rows"></div>
+        <div id="pager"></div>
+      </section>
+      <section id="paper"></section>
+      <section id="source"></section>
+    </div>
+    <footer><span>Saved Qwen scores · Prewritten Korean summaries</span><span>Fictional publishers and stories</span></footer>
+  </div>
+</main>
+<dialog id="method" aria-labelledby="method-title">
+  <form method="dialog"><button aria-label="Close method">×</button></form>
+  <h2 id="method-title">How selection works</h2>
+  <p>A local Qwen model scored the relevance of 12 fictional English headlines to digital assets and AI infrastructure. This page reads the saved results. Scores can be wrong, even for obvious examples.</p>
+  <ol>
+    <li>Keep the first appearance of a headline from each publisher. Ignore case, repeated spaces and sentence-ending punctuation.</li>
+    <li>Keep stories at or above the minimum score.</li>
+    <li>Rank by score, then arrival time. Stop taking stories from a publisher once it reaches the cap.</li>
+    <li>Assemble the selected stories using the Korean text supplied with each headline.</li>
+  </ol>
+  <p>The feed, scores and Korean text stay fixed. Changing the rules recalculates the selection in your browser.</p>
+  <a href="articles.json">Feed</a> · <a href="scores.json">Model results</a> · <a href="https://github.com/paulkim960/ai-research-pipeline#reproduce-the-scores">Reproduce</a>
+</dialog>
+<noscript>Enable JavaScript to inspect the recorded scores.</noscript>
+</body>
+</html>
